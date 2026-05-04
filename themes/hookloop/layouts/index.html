@@ -1,0 +1,74 @@
+{{ define "main" }}
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">
+      <img src="{{ "images/logo.jpg" | relURL }}" alt="Hook Loop Repeat" class="nav-logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#makes">Our Makes</a></li>
+      <li><a href="#custom">Custom Orders</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <img src="{{ "images/logo.jpg" | relURL }}" alt="Hook Loop Repeat" class="hero-logo">
+      <p class="hero-tagline">{{ .Site.Params.tagline }}</p>
+      <p class="hero-sub">Handcrafted crochet animals and gifts — each one made with care by three sisters.</p>
+      <a href="#makes" class="btn">See What We Make</a>
+    </div>
+  </section>
+
+  <section class="section" id="makes">
+    <div class="container">
+      <h2 class="section-heading">Our Makes</h2>
+      <p class="section-intro">Every piece is handmade to order. Here's what we currently make:</p>
+      <div class="makes-grid">
+        {{ range hugo.Data.products }}
+        <div class="make-card">
+          <span class="make-emoji" aria-hidden="true">{{ .emoji }}</span>
+          <span class="make-name">{{ .name }}</span>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--teal" id="custom">
+    <div class="container">
+      <h2 class="section-heading">Custom Orders</h2>
+      <p>Don't see the animal you're looking for? We're always up for a challenge! Get in touch through our request form and we'll see what we can do.</p>
+      <a href="{{ .Site.Params.googleFormURL }}" class="btn btn--white" target="_blank" rel="noopener noreferrer">Request a Custom Order</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container container--narrow">
+      <h2 class="section-heading">About Us</h2>
+      <div class="about-body">
+        {{ .Content }}
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer-name">Hook Loop Repeat</p>
+    <p class="footer-heart">Made with ♥</p>
+    {{ with .Site.Params.social.instagram }}
+    <a href="https://instagram.com/{{ . }}" class="footer-social" target="_blank" rel="noopener">Instagram</a>
+    {{ end }}
+    {{ with .Site.Params.social.facebook }}
+    <a href="https://facebook.com/{{ . }}" class="footer-social" target="_blank" rel="noopener">Facebook</a>
+    {{ end }}
+  </div>
+</footer>
+
+{{ end }}

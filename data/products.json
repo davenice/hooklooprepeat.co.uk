@@ -1,0 +1,15 @@
+[
+  {"name": "Snowflakes",       "emoji": "❄️"},
+  {"name": "Mini Whales",      "emoji": "🐳"},
+  {"name": "Dinosaurs",        "emoji": "🦕"},
+  {"name": "Dolphins",         "emoji": "🐬"},
+  {"name": "Manta Rays",       "emoji": "🌊"},
+  {"name": "Monkeys",          "emoji": "🐒"},
+  {"name": "Reindeers",        "emoji": "🦌"},
+  {"name": "Sharks",           "emoji": "🦈"},
+  {"name": "Ballerina Teddies","emoji": "🩰"},
+  {"name": "Mermaid Teddies",  "emoji": "🧜"},
+  {"name": "Hedgehogs",        "emoji": "🦔"},
+  {"name": "Turtles",          "emoji": "🐢"},
+  {"name": "Giant Whales",     "emoji": "🐋"}
+]

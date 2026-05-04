@@ -1,0 +1,14 @@
+baseURL = 'https://hooklooprepeat.co.uk/'
+locale = 'en-gb'
+disableKinds = ["taxonomy", "term"]
+title = 'Hook Loop Repeat'
+theme = 'hookloop'
+
+[params]
+  description = "Handmade crochet gifts made with love by three sisters"
+  tagline = "Made with love, one stitch at a time"
+  googleFormURL = "https://forms.gle/AjMKBeMXZLjkkgJv6"
+
+[params.social]
+  instagram = ""
+  facebook  = ""
